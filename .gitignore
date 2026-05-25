@@ -1,0 +1,10 @@
+.venv/
+.env
+__pycache__/
+.DS_Store
+
+# Large local artifacts. Rebuild these with `python ingest.py`.
+data/*
+!data/.gitkeep
+finance_faiss_index/*
+!finance_faiss_index/.gitkeep
